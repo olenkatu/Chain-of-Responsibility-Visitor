@@ -1,4 +1,6 @@
-package ucu.edu.ua.Task1;
+package ucu.edu.ua;
+
+import ucu.edu.ua.Task1.ATM;
 
 public class Main {
     public static void main(String[] args) {
